@@ -47,7 +47,7 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 revealEls.forEach(el => revealObserver.observe(el));
 
-// Contact form submission (Formspree)
+// Contact form submission (FormSubmit.co)
 const contactForm = document.getElementById('contact-form');
 const formNote = document.getElementById('form-note');
 if (contactForm) {
