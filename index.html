@@ -5,7 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anita Ganji Moghadam — Network Automation Engineer</title>
 <meta name="description" content="Personal portfolio of Anita Ganji Moghadam, Network Automation Engineer at GreenWeb.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anita Ganji Moghadam — Network Automation Engineer">
+<meta property="og:description" content="Personal portfolio of Anita Ganji Moghadam, Network Automation Engineer at GreenWeb. Python, NetBox, Jinja, and building toward zero-touch network operations.">
+<meta property="og:image" content="https://anitagm.github.io/anita-portfolio/assets/profile.jpg">
+<meta property="og:url" content="https://anitagm.github.io/anita-portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anita Ganji Moghadam — Network Automation Engineer">
+<meta name="twitter:description" content="Personal portfolio of Anita Ganji Moghadam, Network Automation Engineer at GreenWeb.">
+<meta name="twitter:image" content="https://anitagm.github.io/anita-portfolio/assets/profile.jpg">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f6fed'/%3E%3Cstop offset='1' stop-color='%2322c58b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Segoe UI, sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EAG%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -48,6 +60,7 @@
       <div class="hero-actions">
         <a href="#contact" class="btn btn-primary">Get in touch</a>
         <a href="#experience" class="btn btn-ghost">See my work</a>
+        <a href="assets/anita-cv.pdf" download class="btn btn-ghost">⬇ Download CV</a>
       </div>
       <div class="hero-tags">
         <span class="tag">Python</span>
@@ -66,7 +79,7 @@
   </section>
 
   <!-- ABOUT -->
-  <section id="about" class="section container">
+  <section id="about" class="section container reveal">
     <h2 class="section-title"><span class="num">01</span> About</h2>
     <div class="about-card">
       <p>When I first joined GreenWeb, one thing kept bugging me: we had a lot of repetitive tasks that ate up time and had to be redone over and over. I kept thinking that if I could just automate them once, I'd never have to do them by hand again. That idea is what pulled me into automation.</p>
@@ -78,7 +91,7 @@
   </section>
 
   <!-- EXPERIENCE -->
-  <section id="experience" class="section container">
+  <section id="experience" class="section container reveal">
     <h2 class="section-title"><span class="num">02</span> Experience</h2>
     <div class="timeline">
 
@@ -93,6 +106,10 @@
           <p>Currently working as a Network Automation Engineer at GreenWeb, focused on automating the team's day-to-day network tasks and moving toward zero-touch operations.</p>
           <div class="chip-row">
             <span class="chip">Python</span><span class="chip">Flask</span>
+          </div>
+          <div class="chip-row" style="margin-top:12px;">
+            <a href="https://www.linkedin.com/company/greenweb/posts/?feedView=all" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">in GreenWeb</a>
+            <a href="https://www.linkedin.com/company/iranserver/posts/?feedView=all" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">in IranServer</a>
           </div>
         </div>
       </div>
@@ -130,7 +147,7 @@
   </section>
 
   <!-- PROJECTS -->
-  <section id="projects" class="section container">
+  <section id="projects" class="section container reveal">
     <h2 class="section-title"><span class="num">03</span> Projects</h2>
     <div class="project-card">
       <div class="project-info">
@@ -146,7 +163,7 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills" class="section container">
+  <section id="skills" class="section container reveal">
     <h2 class="section-title"><span class="num">04</span> Skills</h2>
     <div class="skills-grid">
       <div class="skill-pill">Python</div>
@@ -165,10 +182,16 @@
       <div class="skill-pill">Prometheus</div>
       <div class="skill-pill">ELK Stack</div>
     </div>
+
+    <h3 class="subsection-title">Languages</h3>
+    <div class="skills-grid">
+      <div class="skill-pill">Persian (Native)</div>
+      <div class="skill-pill">English (Professional)</div>
+    </div>
   </section>
 
   <!-- EDUCATION & CERTS -->
-  <section id="education" class="section container">
+  <section id="education" class="section container reveal">
     <h2 class="section-title"><span class="num">05</span> Education &amp; Certifications</h2>
     <div class="two-col">
       <div class="info-card">
@@ -191,7 +214,7 @@
   </section>
 
   <!-- MEMORIES -->
-  <section id="memories" class="section container">
+  <section id="memories" class="section container reveal">
     <h2 class="section-title"><span class="num">06</span> Memories from Work</h2>
     <div class="gallery">
       <figure class="gallery-item">
@@ -210,7 +233,7 @@
   </section>
 
   <!-- RECOMMENDATION -->
-  <section class="section container">
+  <section class="section container reveal">
     <h2 class="section-title"><span class="num">07</span> Recommendation</h2>
     <blockquote class="quote-card">
       <p>“I had the pleasure of working closely with Anita, and I was truly impressed by how quickly she established herself as a valuable team member. From the very beginning, she demonstrated exceptional motivation, curiosity, and commitment to learning and delivering results. Anita is not only fast at grasping new concepts but also proactive in applying them to real tasks, often going beyond expectations. Her positive energy and eagerness to contribute have had a noticeable impact on our team's performance. What stood out the most is her professionalism and ability to approach challenges with both creativity and responsibility. I'm confident that Anita will continue to grow rapidly and make significant contributions wherever she goes.”</p>
@@ -219,14 +242,25 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section container">
+  <section id="contact" class="section container reveal">
     <h2 class="section-title"><span class="num">08</span> Contact</h2>
     <div class="contact-card">
       <p>Feel free to reach out — I'm always happy to talk about network automation, or new opportunities.</p>
       <div class="contact-links">
         <a href="mailto:anitaganji456@gmail.com" class="btn btn-primary">✉️ anitaganji456@gmail.com</a>
         <a href="https://www.linkedin.com/in/anita-ganji-moghadam-56701b327/" target="_blank" rel="noopener" class="btn btn-ghost">in LinkedIn</a>
+        <a href="https://github.com/Anitagm" target="_blank" rel="noopener" class="btn btn-ghost">💻 GitHub</a>
       </div>
+
+      <form id="contact-form" class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+        </div>
+        <textarea name="message" rows="4" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note" id="form-note"></p>
+      </form>
     </div>
   </section>
 

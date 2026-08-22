@@ -34,3 +34,40 @@ sections.forEach(sec => observer.observe(sec));
 
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Scroll reveal animation
+const revealEls = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('is-visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+revealEls.forEach(el => revealObserver.observe(el));
+
+// Contact form submission (Formspree)
+const contactForm = document.getElementById('contact-form');
+const formNote = document.getElementById('form-note');
+if (contactForm) {
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    formNote.textContent = 'Sending…';
+    try {
+      const res = await fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        formNote.textContent = 'Thanks! Your message was sent.';
+        contactForm.reset();
+      } else {
+        formNote.textContent = 'Something went wrong. Please email me directly.';
+      }
+    } catch {
+      formNote.textContent = 'Something went wrong. Please email me directly.';
+    }
+  });
+}
