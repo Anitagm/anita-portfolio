@@ -47,17 +47,3 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 revealEls.forEach(el => revealObserver.observe(el));
 
-// Contact form submission (FormSubmit.co)
-// NOTE: submits as a normal form for now (no JS interception). FormSubmit
-// requires one real, full-page submission per email address to send an
-// activation link before AJAX submissions will work. Once anitaganji456@gmail.com
-// is activated, this can be switched back to the fetch-based AJAX version
-// (see git history) for an in-page "Sending…" / success message instead of
-// a page redirect.
-const contactForm = document.getElementById('contact-form');
-const formNote = document.getElementById('form-note');
-if (contactForm && formNote) {
-  contactForm.addEventListener('submit', () => {
-    formNote.textContent = 'Sending…';
-  });
-}
